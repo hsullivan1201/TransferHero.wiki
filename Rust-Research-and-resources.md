@@ -1,6 +1,6 @@
 # General Rust knowledge
 
-Install locally using https://www.rust-lang.org/tools/install
+Install locally using [rustup.rs](https://rustup.rs/)
 
 [The Rust Programming Language](https://doc.rust-lang.org/book/) by Steve Klabnik and Carol Nichols, the official guide to Rust. Free.
 
@@ -22,3 +22,6 @@ Install locally using https://www.rust-lang.org/tools/install
 [eframe](https://docs.rs/eframe/latest/eframe/) egui framework
 
 Frontend: [Yew](https://docs.rs/yew/latest/yew/) uses wasm.
+
+# Environment setup
+ * VSCode with GitLens,rust-analyzer
