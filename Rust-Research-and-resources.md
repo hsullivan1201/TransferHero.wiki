@@ -12,6 +12,8 @@ Install locally using https://www.rust-lang.org/tools/install
 
 [A Half hour to learn Rust](https://fasterthanli.me/articles/a-half-hour-to-learn-rust) - seems alright. other articles by this guy supposed to be good and accessible.
 
+[Rust for the impatient](https://www.youtube.com/watch?v=br3GIIQeefY) - a quick video based on the above post
+
 # Frameworks
 [Rocket](https://rocket.rs/) - Seems to have an excellent reputation
 
