@@ -6,6 +6,8 @@ Install locally using https://www.rust-lang.org/tools/install
 
 [Rust By Example](https://doc.rust-lang.org/rust-by-example/), Interactive tutorial. Official.
 
+[Rust and Webassembly](https://rustwasm.github.io/docs/book/introduction.html), Short guide on using Rust to make webapps. Doesn't seem super complicated.
+
 [Zero To Production In Rust: An introduction to backend development](https://www.zero2prod.com) - seems recommended by many for backend development techniques. costs some money
 
 # Frameworks
