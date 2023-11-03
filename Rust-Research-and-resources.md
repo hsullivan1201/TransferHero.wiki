@@ -14,7 +14,9 @@ Install locally using https://www.rust-lang.org/tools/install
 
 [Rust for the impatient](https://www.youtube.com/watch?v=br3GIIQeefY) - a quick video based on the above post
 
-# Frameworks
+# Frameworks, libraries, tools
 [Rocket](https://rocket.rs/) - Seems to have an excellent reputation
+
+[egui](https://www.egui.rs/), an easy to use Rust GUI for use in wasm
 
 Frontend: [Yew](https://docs.rs/yew/latest/yew/) uses wasm.
