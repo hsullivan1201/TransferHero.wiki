@@ -7,6 +7,7 @@ Some user stories for this project include:
 * As a user, I want to know how to navigate between platforms at my transfer station
 * As a user, I want to know how long it will take to travel between trains at a transfer
 * As a time-constrained rider, I want to know which train car to ride in to make my transfer as quick as possible
+* As a time-constrained rider, I want to know which station to transfer at to reach my destination as fast as possible.
 
 * As a consumer, I want a fare estimate for the route
 * As a metrorail passholder I want to set my pass value, so that fare estimates take my passholder status into account
