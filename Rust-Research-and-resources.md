@@ -5,6 +5,7 @@ Install locally using https://www.rust-lang.org/tools/install
 [The Rust Programming Language](https://doc.rust-lang.org/book/) by Steve Klabnik and Carol Nichols, the official guide to Rust. Free.
 
 [Rust By Example](https://doc.rust-lang.org/rust-by-example/), Interactive tutorial. Official.
+
 [Zero To Production In Rust: An introduction to backend development](https://www.zero2prod.com) - seems recommended by many for backend development techniques. costs some money
 
 # Frameworks
