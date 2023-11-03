@@ -19,4 +19,6 @@ Install locally using https://www.rust-lang.org/tools/install
 
 [egui](https://www.egui.rs/), an easy to use Rust GUI for use in wasm
 
+[eframe](https://docs.rs/eframe/latest/eframe/) egui framework
+
 Frontend: [Yew](https://docs.rs/yew/latest/yew/) uses wasm.
