@@ -9,4 +9,6 @@ Install locally using https://www.rust-lang.org/tools/install
 [Zero To Production In Rust: An introduction to backend development](https://www.zero2prod.com) - seems recommended by many for backend development techniques. costs some money
 
 # Frameworks
-Frontend: [Yew](https://docs.rs/yew/latest/yew/)
+[Rocket](https://rocket.rs/) - Seems to have an excellent reputation
+
+Frontend: [Yew](https://docs.rs/yew/latest/yew/) uses wasm.
