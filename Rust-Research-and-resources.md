@@ -10,6 +10,8 @@ Install locally using https://www.rust-lang.org/tools/install
 
 [Zero To Production In Rust: An introduction to backend development](https://www.zero2prod.com) - seems recommended by many for backend development techniques. costs some money
 
+[A Half hour to learn Rust](https://fasterthanli.me/articles/a-half-hour-to-learn-rust) - seems alright. other articles by this guy supposed to be good and accessible.
+
 # Frameworks
 [Rocket](https://rocket.rs/) - Seems to have an excellent reputation
 
